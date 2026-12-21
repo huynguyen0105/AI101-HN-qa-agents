@@ -1,40 +1,33 @@
 # qa-agent
 
-`qa-agent` là Repository nền tảng cho công việc QA có hỗ trợ Agent. Repository
-giúp lập kế hoạch, tạo Prompt, quản lý Test Case và Test Data, thực thi kiểm
-thử có kiểm soát, lưu Evidence và báo cáo kết quả.
+`qa-agent` là Repository phục vụ học tập và thực hành Agentic QA, tập trung vào việc ứng dụng AI Agent trong các hoạt động kiểm thử phần mềm.
 
 ## Mục đích và phạm vi
 
-Repository tập trung vào nền tảng Agentic QA: trách nhiệm của con người,
-Workflow có kiểm soát, đánh giá rủi ro, Traceability và xử lý Evidence. Nội dung
-áp dụng cho ứng dụng web, API, mobile hoặc dịch vụ.
+Repository cung cấp nền tảng tài liệu để tổ chức Prompt, Test Plan, Test Case, Test Data, Workflow và báo cáo kiểm thử.
 
-Agent có thể hỗ trợ phân tích và tạo tài liệu, nhưng người kiểm thử chịu trách
-nhiệm phê duyệt phạm vi, dữ liệu, cách thực thi và kết luận phát hành.
+Các nội dung tập trung vào Human Review, Risk-based Testing, Traceability và Evidence.
 
-## Thiết lập cơ bản
+Agent có thể hỗ trợ phân tích và tạo tài liệu. Người kiểm thử vẫn chịu trách nhiệm phê duyệt phạm vi, dữ liệu, hướng thực thi và kết luận kiểm thử.
 
-Repository không yêu cầu Framework hoặc dependency. Có thể bắt đầu bằng:
+## Bắt đầu
 
-1. Đọc [nền tảng Agentic QA](docs/agentic-qa-foundations.md).
-2. Chọn Prompt phù hợp trong [prompts/](prompts/README.md).
-3. Viết hoặc xem Test Case trong [test-cases/](test-cases/README.md).
-4. Sử dụng dữ liệu đã vệ sinh trong [test-data/](test-data/README.md).
-5. Xem mẫu báo cáo trong [reports/](reports/README.md).
+Repository không yêu cầu Framework hoặc dependency. Để bắt đầu:
+
+1. Đọc [Agentic QA Foundations](docs/agentic-qa-foundations.md).
+2. Tìm hiểu [Prompts](prompts/README.md).
+3. Tham khảo [Test Cases](test-cases/README.md).
+4. Sử dụng [Test Data](test-data/README.md).
+5. Xem [Report Templates](reports/README.md).
 
 ## Cấu trúc Repository
 
 | Thư mục | Nội dung |
-| --- | --- |
-| [docs/](docs/README.md) | Nguyên tắc, Workflow, convention và đánh giá rủi ro |
-| [prompts/](prompts/README.md) | Prompt tái sử dụng cho các hoạt động QA |
-| [test-cases/](test-cases/README.md) | Test Case có thể review và truy xuất |
-| [test-data/](test-data/README.md) | Test Data đã vệ sinh và fixture mẫu |
-| [reports/](reports/README.md) | Mẫu và báo cáo kiểm thử |
+|---|---|
+| [docs/](docs/README.md) | Agentic QA Foundations, Workflow và conventions |
+| [prompts/](prompts/README.md) | Prompt cho Test Plan, Test Case và Defect Report |
+| [test-cases/](test-cases/README.md) | Test Case structure và examples |
+| [test-data/](test-data/README.md) | Test Data và JSON fixtures |
+| [reports/](reports/README.md) | QA Report templates và Evidence |
 
-## Điều hướng
-
-Bắt đầu từ [tài liệu chi tiết](docs/README.md) để xem trình tự đọc và quy tắc
-điều phối. Các quy tắc chung được duy trì tại các tài liệu tham chiếu thay vì
-lặp lại trong README này.
+Chi tiết về quy trình và quy tắc sử dụng được trình bày trong các tài liệu tham chiếu tương ứng.
