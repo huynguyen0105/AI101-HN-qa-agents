@@ -1,0 +1,44 @@
+# File hệ điều hành
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Trạng thái editor và IDE
+.vscode/
+.idea/
+*.suo
+*.swp
+*.sublime-workspace
+
+# Môi trường local và secret
+.env
+.env.*
+*.local
+*.log
+coverage/
+.coverage
+htmlcov/
+*.pem
+*.key
+!test-data/.env.example
+
+# Artifact runtime của Agent và Test
+.cache/
+.temp/
+tmp/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+playwright-report/
+test-results/
+
+# Báo cáo sinh ra
+reports/*.html
+reports/*.xml
+reports/*.json
+reports/screenshots/
+
+# Giữ Report template và tóm tắt
+!reports/README.md
+!reports/report-template.md

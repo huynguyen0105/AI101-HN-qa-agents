@@ -1,0 +1,37 @@
+{
+  "fixtures": {
+    "valid_user": {
+      "label": "Người dùng chuẩn hợp lệ",
+      "username": "qa.valid.user@example.test",
+      "role": "standard-user",
+      "status": "enabled",
+      "environment": "QA",
+      "secret_reference": "QA_TEST_VALID_PASSWORD",
+      "cleanup": "Sign out and end the session"
+    },
+    "locked_user": {
+      "label": "Test user đang bị khóa",
+      "username": "qa.locked.user@example.test",
+      "role": "standard-user",
+      "status": "locked",
+      "environment": "QA",
+      "secret_reference": "QA_TEST_LOCKED_PASSWORD",
+      "cleanup": "Unlock only through the approved test reset"
+    },
+    "readonly_user": {
+      "label": "Test user chỉ đọc",
+      "username": "qa.readonly.user@example.test",
+      "role": "read-only",
+      "status": "enabled",
+      "environment": "QA",
+      "secret_reference": "QA_TEST_READONLY_PASSWORD",
+      "cleanup": "Sign out and end the session"
+    }
+  },
+  "conventions": {
+    "domains": "Chỉ dùng domain .test",
+    "passwords": "Dùng secret reference, không dùng password value",
+    "identifiers": "Chỉ dùng synthetic value",
+    "isolation": "Không chia sẻ account qua các mutation test chạy song song"
+  }
+}
